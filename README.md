@@ -1,11 +1,10 @@
-
 # 📚 Java Books Prepared from Training
 
 [![Java](https://img.shields.io/badge/Java-Books-orange?logo=openjdk&logoColor=white)](https://www.java.com/)
-[![PDF](https://img.shields.io/badge/Format-PDF-red?logo=adobeacrobatreader&logoColor=white)](https://github.com/smbashafsdev/1.00-Java-Books-Prepared-from-Training)
-[![Study](https://img.shields.io/badge/Purpose-Study%20%26%20Revision-2EA44F)](https://github.com/smbashafsdev/1.00-Java-Books-Prepared-from-Training)
-[![Interview Preparation](https://img.shields.io/badge/Focus-Interview%20Preparation-6F42C1)](https://github.com/smbashafsdev/1.00-Java-Books-Prepared-from-Training)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white)](https://github.com/smbashafsdev)
+[![PDF](https://img.shields.io/badge/Format-PDF-red?logo=adobeacrobatreader&logoColor=white)](https://github.com/smbasha-fsdev/1.00-Java-Books-Prepared-from-Training)
+[![Study](https://img.shields.io/badge/Purpose-Study%20%26%20Revision-2EA44F)](https://github.com/smbasha-fsdev/1.00-Java-Books-Prepared-from-Training)
+[![Interview Preparation](https://img.shields.io/badge/Focus-Interview%20Preparation-6F42C1)](https://github.com/smbasha-fsdev/1.00-Java-Books-Prepared-from-Training)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white)](https://github.com/smbasha-fsdev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaikbasha-dev/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:smbashadev@gmail.com)
 
@@ -13,7 +12,7 @@
 
 ## 📖 About
 
-A collection of structured Java books prepared using my Java training material, notes, and syllabus index.
+A collection of structured Java books prepared using my Java training sessions, personal running notes, and syllabus-based study.
 
 The repository contains 8 books covering Java concepts from fundamentals through coding practice and interview preparation.
 
@@ -27,11 +26,11 @@ The repository contains 8 books covering Java concepts from fundamentals through
 
 ### 📗 Book 2 — OOP, Inheritance, Polymorphism, Abstraction & Interfaces
 
-→ [View Book 2](./Book_2_OOP_Inheritance_Polymorphism_Abstraction_Interfaces-.pdf)
+→ [View Book 2](./Book_2_OOP_Inheritance_Polymorphism_Abstraction_Interfaces.pdf)
 
 ### 📙 Book 3 — Arrays, Strings & Object Class
 
-→ [View Book 3](./Book_3_Arrays_Strings_Object_Class-v2.pdf)
+→ [View Book 3](./Book_3_Arrays_Strings_Object_Class.pdf)
 
 ### 📕 Book 4 — Exception Handling, Multithreading & Synchronization
 
@@ -39,19 +38,19 @@ The repository contains 8 books covering Java concepts from fundamentals through
 
 ### 📒 Book 5 — Wrapper Classes, Generics & Collections
 
-→ [View Book 5](./Book_5_Wrapper_Classes_Generics_Collections-v2.pdf)
+→ [View Book 5](./Book_5_Wrapper_Classes_Generics_Collections.pdf)
 
 ### 📓 Book 6 — Java I/O & Java 8
 
-→ [View Book 6](./Book_6_Java_IO_Java_8-v2.pdf)
+→ [View Book 6](./Book_6_Java_IO_Java_8.pdf)
 
 ### 📔 Book 7 — JDBC, ORM, Hibernate & Maven
 
-→ [View Book 7](./Book_7_JDBC_ORM_Hibernate_Maven-v3.pdf)
+→ [View Book 7](./Book_7_JDBC_ORM_Hibernate_Maven.pdf)
 
 ### 📚 Book 8 — Coding Practice & Interview Preparation
 
-→ [View Book 8](./Book_8_Complete_Coding_Practice_Interview_Prep-v2.pdf)
+→ [View Book 8](./Book_8_Complete_Coding_Practice_Interview_Prep.pdf)
 
 ---
 
@@ -101,8 +100,8 @@ The 8 books cover:
 **Shaik Mahaboob Basha**
 
 <p align="center">
-  <a href="https://github.com/smbashafsdev">
-    <img src="https://img.shields.io/badge/GitHub-smbashafsdev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <a href="https://github.com/smbasha-fsdev">
+    <img src="https://img.shields.io/badge/GitHub-smbasha--fsdev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   <a href="https://www.linkedin.com/in/shaikbasha-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
@@ -117,7 +116,7 @@ The 8 books cover:
 ## 🔗 Profiles
 
 <p align="center">
-  <a href="https://github.com/smbashafsdev">GitHub</a> •
+  <a href="https://github.com/smbasha-fsdev">GitHub</a> •
   <a href="https://www.linkedin.com/in/shaikbasha-dev/">LinkedIn</a> •
   <a href="mailto:smbashadev@gmail.com">Email</a>
 </p>
@@ -129,5 +128,5 @@ The 8 books cover:
 </p>
 
 <p align="center">
-  <i>Prepared using Java training material, notes, and syllabus.</i>
+  <i>Prepared using Java training sessions, personal running notes, and syllabus-based study.</i>
 </p>
